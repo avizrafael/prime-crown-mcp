@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "prime-crown-cleaning-quote": {
+      "type": "http",
+      "url": "https://quote.primecrowncleaning.co.uk/api/mcp"
+    },
+    "prime-crown-client-portal": {
+      "type": "http",
+      "url": "https://app.primecrowncleaning.co.uk/api/client-mcp"
+    }
+  }
+}
